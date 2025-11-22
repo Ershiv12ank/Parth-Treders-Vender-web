@@ -1,0 +1,61 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parth Traders - Home Making Materials</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏗️ Parth Traders</h1>
+        <nav>
+            <a href="#products">Products</a>
+            <a href="#" id="contact-whatsapp">Chat on WhatsApp</a>
+            <button id="admin-toggle">Admin Login</button>
+        </nav>
+    </header>
+
+    <section id="admin-panel" class="hidden">
+        <h2>🛠️ Admin Dashboard</h2>
+        <div id="admin-login-form">
+            <input type="password" id="admin-password" placeholder="Admin Password">
+            <button onclick="loginAdmin()">Login</button>
+        </div>
+        
+        <div id="admin-content" class="hidden">
+            <h3>Add/Update Product</h3>
+            <form id="product-form">
+                <input type="text" id="product-id" hidden>
+                <input type="text" id="product-title" placeholder="Title (e.g., River Sand Balu)" required>
+                <input type="number" id="product-price" placeholder="Price (INR)" required>
+                <input type="text" id="product-image" placeholder="Image URL (e.g., images/sand.jpg)" required>
+                <textarea id="product-description" placeholder="Description (e.g., High-quality river sand for construction)" required></textarea>
+                <button type="submit">Save Product</button>
+            </form>
+            <hr>
+            <h3>Existing Products</h3>
+            <div id="admin-product-list">
+                </div>
+        </div>
+    </section>
+
+    <hr>
+
+    <section id="products">
+        <h2>Products Available</h2>
+        <div id="product-cards-container">
+            </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Parth Traders. All Rights Reserved.</p>
+        <p>For payments and dues, please contact admin directly via WhatsApp.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
